@@ -12,6 +12,9 @@ export default function Recetas() {
   return (
     <>
       <h1 className="mb-4">Recetas</h1>
+      <Link to="/recetas/nueva" className="btn btn-success mb-4">
+  Nueva receta
+</Link>
       <div className="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
         {recetas.map((receta) => (
           <div className="col" key={receta.id}>
@@ -21,4 +24,4 @@ export default function Recetas() {
       </div>
     </>
   )
-}
+}import { Link } from 'react-router-dom'

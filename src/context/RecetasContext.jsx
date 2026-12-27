@@ -7,6 +7,15 @@ export function RecetasProvider({ children }) {
   const [recetas, setRecetas] = useState([])
   const [cargando, setCargando] = useState(true)
   const [error, setError] = useState(null)
+  const [favoritos, setFavoritos] = useState([])
+
+  function alternarFavorito(id) {
+    setFavoritos((anteriores) =>
+      anteriores.includes(id)
+        ? anteriores.filter((f) => f !== id)
+        : [...anteriores, id]
+    )
+  }
 
   useEffect(() => {
     async function traerRecetas() {
@@ -31,7 +40,9 @@ export function RecetasProvider({ children }) {
   }, [])
 
   return (
-    <RecetasContext.Provider value={{ recetas, setRecetas, cargando, error }}>
+    <RecetasContext.Provider
+      value={{ recetas, setRecetas, cargando, error, favoritos, alternarFavorito }}
+    >
       {children}
     </RecetasContext.Provider>
   )

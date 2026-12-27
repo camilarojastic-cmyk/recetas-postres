@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useRecetas } from '../context/RecetasContext'
 import Cargando from '../components/Cargando'
 import MensajeError from '../components/MensajeError'
+import BotonFavorito from '../components/BotonFavorito'
 
 const URL = 'https://www.themealdb.com/api/json/v1/1/lookup.php?i='
 
@@ -82,6 +83,9 @@ export default function DetalleReceta() {
         <button className="btn btn-danger" onClick={eliminar}>
           Eliminar
         </button>
+        <div className="mt-3">
+          <BotonFavorito id={id} />
+        </div>
       </div>
     </div>
   )

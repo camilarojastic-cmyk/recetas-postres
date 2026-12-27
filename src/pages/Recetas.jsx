@@ -15,13 +15,7 @@ export default function Recetas() {
       <Link to="/recetas/nueva" className="btn btn-success mb-4">
   Nueva receta
 </Link>
-      <div className="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
-        {recetas.map((receta) => (
-          <div className="col" key={receta.id}>
-            <RecetaCard receta={receta} />
-          </div>
-        ))}
-      </div>
+      import ListaRecetas from '../components/ListaRecetas'
     </>
   )
 }import { Link } from 'react-router-dom'

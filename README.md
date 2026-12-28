@@ -1,16 +1,42 @@
-# React + Vite
+# Recetas de postres
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web hecha con React para explorar y gestionar recetas de postres, usando la API gratuita [TheMealDB](https://www.themealdb.com/api.php).
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Listado y detalle de recetas
+- Crear, editar y eliminar recetas
+- Favoritos
+- Formulario de contacto con validación (Web3Forms)
+- Diseño responsive
 
-## React Compiler
+## Tecnologías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React, JavaScript, Vite, React Router DOM, Bootstrap, CSS y Web3Forms.
 
-## Expanding the Oxlint configuration
+## Cómo ejecutarlo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Requiere Node.js 20.19 o superior (o 22.12 o superior) y Git.
+
+```bash
+git clone https://github.com/camilarojastic-cmyk/recetas-postres.git
+cd recetas-postres
+npm install
+npm run dev
+```
+
+Abrir la dirección que muestra la terminal (normalmente http://localhost:5173).
+
+## Estructura
+
+- `src/pages`: páginas de la aplicación
+- `src/components`: componentes reutilizables
+- `src/context`: estado compartido de recetas y favoritos
+
+## Aclaraciones
+
+Los cambios y favoritos se guardan solo en el estado de React, por lo que se pierden al recargar la página. Las recetas de la API están en inglés.
+
+## Autora
+
+Camila Abigail Rojas

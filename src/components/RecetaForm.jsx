@@ -24,7 +24,7 @@ export default function RecetaForm({ receta }) {
       setError('Completá todos los campos')
       return
     }
-    if (!datos.imagen.trim().startsWith('http')) {
+    if (!/^(http|\/recetas\/)/.test(datos.imagen.trim())) {
       setError('La imagen tiene que ser un enlace que empiece con http')
       return
     }

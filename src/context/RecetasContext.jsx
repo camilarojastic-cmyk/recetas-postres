@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react'
+import { misRecetas } from '../data/misRecetas'
 
 const RecetasContext = createContext()
 const URL = 'https://www.themealdb.com/api/json/v1/1/filter.php?c=Dessert'
@@ -23,13 +24,12 @@ export function RecetasProvider({ children }) {
         const respuesta = await fetch(URL)
         if (!respuesta.ok) throw new Error('No se pudieron cargar las recetas')
         const datos = await respuesta.json()
-        setRecetas(
-          datos.meals.map((meal) => ({
-            id: meal.idMeal,
-            titulo: meal.strMeal,
-            imagen: meal.strMealThumb,
-          }))
-        )
+        const recetasApi = datos.meals.map((meal) => ({
+          id: meal.idMeal,
+          titulo: meal.strMeal,
+          imagen: meal.strMealThumb,
+        }))
+        setRecetas([...misRecetas, ...recetasApi])
       } catch (err) {
         setError(err.message)
       } finally {

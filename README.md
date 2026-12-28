@@ -35,7 +35,7 @@ Abrir la dirección que muestra la terminal (normalmente http://localhost:5173).
 
 ## Aclaraciones
 
-Los cambios y favoritos se guardan solo en el estado de React, por lo que se pierden al recargar la página. Las recetas de la API están en inglés.
+Los cambios y favoritos se guardan solo en el estado de React, por lo que se pierden al recargar la página incluye recetas propias en español; las de la API están en inglés".
 
 ## Autora
 
